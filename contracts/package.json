@@ -1,0 +1,27 @@
+{
+  "name": "contracts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --runInBand --testPathPatterns=/tests"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "build/release.js",
+      "types": "build/release.d.ts"
+    }
+  },
+  "dependencies": {
+    "@wakeuplabs/as-stylus": "*",
+    "@types/jest": "^30.0.0",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.4"
+  },
+  "devDependencies": {
+    "assemblyscript": "^0.27.35"
+  }
+}
