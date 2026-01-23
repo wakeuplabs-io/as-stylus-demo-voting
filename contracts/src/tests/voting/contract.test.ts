@@ -130,6 +130,7 @@ describe("Voting Contract Tests", () => {
       expect(currentProposal.endTs).toBe(endTs);
       expect(currentProposal.forVotes).toBe(0n);
       expect(currentProposal.againstVotes).toBe(0n);
+      expect(currentProposal.abstainVotes).toBe(0n);
 
       const currentDescription = (await contract.read("getProposalDescription", [proposalId])) as string;
       expect(currentDescription).toBe(description);
