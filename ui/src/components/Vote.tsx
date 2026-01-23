@@ -94,7 +94,7 @@ export default function Vote({ account }: VoteProps) {
             <div className="alert alert-info">
               <div>
                 <p className="font-semibold">Current Votes:</p>
-                <p>For: {proposal.forVotes} | Against: {proposal.againstVotes} | Abstain: {0}</p>
+                <p>For: {proposal.forVotes} | Against: {proposal.againstVotes} | Abstain: {proposal.againstVotes}</p>
               </div>
             </div>
           )}

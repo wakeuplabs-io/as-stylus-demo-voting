@@ -75,7 +75,7 @@ export default function ProposalDetails() {
                   </div>
                   <div className="stat bg-base-200 rounded-lg p-4">
                     <div className="stat-title">Abstain</div>
-                    <div className="stat-value text-gray-600">{0}</div>
+                    <div className="stat-value text-gray-600">{proposal.againstVotes}</div>
                   </div>
                 </div>
               </div>
